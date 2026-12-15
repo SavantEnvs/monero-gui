@@ -1,0 +1,11 @@
+project: savantenvs/monero-gui
+target: fuzz_openpgp_pubkey
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_openpgp_pubkey/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_openpgp_pubkey
+    libfuzzer: true
+    timeout: 5

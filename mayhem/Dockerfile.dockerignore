@@ -1,0 +1,3 @@
+# Upstream's root .dockerignore excludes everything ("*") for its own release Dockerfiles. BuildKit
+# reads this Dockerfile-specific ignore file instead, so the commit image gets the whole checkout
+# (including .git, SPEC §6.2 item 2). Nothing is excluded.
